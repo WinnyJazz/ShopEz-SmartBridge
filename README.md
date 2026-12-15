@@ -4,6 +4,7 @@ A full-stack **MERN e-commerce web application** where customers can browse, sea
 
 Built as the **capstone project** for the **MongoDB MERN Developer program (LastMile Program) by SmartBridge Educational Services**.
 
+[![Demo Video](https://img.shields.io/badge/Demo%20Video-YouTube-red?logo=youtube)](https://youtu.be/05tgal_BV3c?si=10wq5w4HkkjqkVsH)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
@@ -13,6 +14,8 @@ Built as the **capstone project** for the **MongoDB MERN Developer program (Last
 ---
 
 ## 🖼️ Preview
+
+▶️ **[Watch the demo video on YouTube](https://youtu.be/05tgal_BV3c?si=10wq5w4HkkjqkVsH)**
 
 <!-- Add screenshots of the app here, e.g.:
 ![Home page](preview-1.png)
